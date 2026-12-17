@@ -1,62 +1,70 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=200&section=header&text=Hi,%20I'm%20Paola!&fontSize=45&fontColor=9D174D&animation=fadeIn" width="100%"/>
+<img src="assets/banner.svg" alt="Paola's Coding Room" width="100%" />
 
-### 🌸 Systems Engineering Student 🌸
+˚₊‧꒰ა Welcome to my little corner of the internet ໒꒱‧₊˚
 
-**Networking | Cybersecurity | Cloud Computing**
+**Systems Engineering Student · UNSA · Perú**
 
-📍 Arequipa, Perú 🇵🇪
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F8D3E2?style=for-the-badge&logo=linkedin&logoColor=9D456D)](https://www.linkedin.com/in/paola-adamari-mayta-quispe-30854a354)
+
+୨୧ ───────── ♡ ───────── ୨୧
 
 </div>
-
----
 
 ## 🌷 About me
 
-I'm **Paola Adamari Mayta Quispe**, a Systems Engineering student at Universidad Nacional de San Agustín de Arequipa (UNSA).
+Hi! I'm **Paola Adamari Mayta Quispe**, a Systems Engineering student at Universidad Nacional de San Agustín de Arequipa (UNSA).
 
-I'm passionate about technology, problem-solving and continuous learning. I enjoy developing projects and exploring new technologies.
-
-## 🎀 Currently learning
-
-- 🌐 Computer Networks & CCNA
-- 🔐 Cybersecurity
-- ☁️ Cloud Computing
-- 🌱 Git & GitHub
-- 💻 Software Development
-
-## 💻 Technologies & tools
+I enjoy learning through hands-on projects, solving problems and exploring the world of technology.
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-FCE7F3?style=for-the-badge&logo=python&logoColor=BE185D)
-![Java](https://img.shields.io/badge/Java-FBCFE8?style=for-the-badge&logo=openjdk&logoColor=BE185D)
-![C++](https://img.shields.io/badge/C++-FCE7F3?style=for-the-badge&logo=cplusplus&logoColor=BE185D)
-![Git](https://img.shields.io/badge/Git-FBCFE8?style=for-the-badge&logo=git&logoColor=BE185D)
-![GitHub](https://img.shields.io/badge/GitHub-FCE7F3?style=for-the-badge&logo=github&logoColor=BE185D)
-![Linux](https://img.shields.io/badge/Linux-FBCFE8?style=for-the-badge&logo=linux&logoColor=BE185D)
-![AWS](https://img.shields.io/badge/AWS-FCE7F3?style=for-the-badge&logo=amazonwebservices&logoColor=BE185D)
-![Cisco](https://img.shields.io/badge/Cisco-FBCFE8?style=for-the-badge&logo=cisco&logoColor=BE185D)
-![VS Code](https://img.shields.io/badge/VS_Code-FCE7F3?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FBCFE8?style=for-the-badge&logo=postgresql&logoColor=BE185D)
+| 🌐 Networking | 🔐 Cybersecurity | ☁️ Cloud Computing |
+| :---: | :---: | :---: |
+| Learning CCNA | Exploring security | Exploring cloud services |
+
+୨୧ ───────── ♡ ───────── ୨୧
 
 </div>
+
+## 🎀 My little toolbox
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-FCE7F3?style=for-the-badge&logo=python&logoColor=9D456D)
+![Java](https://img.shields.io/badge/Java-F8D3E2?style=for-the-badge&logo=openjdk&logoColor=9D456D)
+![C++](https://img.shields.io/badge/C%2B%2B-FCE7F3?style=for-the-badge&logo=cplusplus&logoColor=9D456D)
+![Linux](https://img.shields.io/badge/Linux-F8D3E2?style=for-the-badge&logo=linux&logoColor=9D456D)
+![Git](https://img.shields.io/badge/Git-FCE7F3?style=for-the-badge&logo=git&logoColor=9D456D)
+![GitHub](https://img.shields.io/badge/GitHub-F8D3E2?style=for-the-badge&logo=github&logoColor=9D456D)
+![AWS](https://img.shields.io/badge/AWS-FCE7F3?style=for-the-badge)
+![Cisco](https://img.shields.io/badge/Cisco-F8D3E2?style=for-the-badge&logo=cisco&logoColor=9D456D)
+![VS Code](https://img.shields.io/badge/VS%20Code-FCE7F3?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F8D3E2?style=for-the-badge&logo=postgresql&logoColor=9D456D)
+
+</div>
+
+## 🧸 My learning diary
+
+- ♡ Computer Networks & CCNA preparation
+- ♡ Cybersecurity fundamentals
+- ♡ Cloud Computing
+- ♡ Git & GitHub workflows
+- ♡ Software development
 
 ## 🎓 Education & training
 
-- **Systems Engineering** — Universidad Nacional de San Agustín de Arequipa.
-- **AWS Academy Cloud Foundations** — Completed, 2026.
-
-## 💌 Let's connect!
+- Systems Engineering — UNSA
+- AWS Academy Cloud Foundations — Completed, 2026
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-EC4899?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paola-adamari-mayta-quispe-30854a354)
+୨୧ ───────── ♡ ───────── ୨୧
 
-♡ *Dream big. Learn every day. Keep growing.* ♡
+**Little steps every day lead to big dreams.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=120&section=footer" width="100%"/>
+*With love, Paola* ♡
 
 </div>
+
