@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Paola's Coding Room" width="100%" />
+<img src="banner.svg" alt="Paola's Coding Room" width="100%" />
 
 ˚₊‧꒰ა Welcome to my little corner of the internet ໒꒱‧₊˚
 
